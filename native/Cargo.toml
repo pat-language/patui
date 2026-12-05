@@ -1,0 +1,27 @@
+# patui's native library: egui drawn with wgpu in a winit window, behind a
+# C interface (patui_*) the pat package's externs call. The pat program
+# owns the loop: each frame pumps the window's events (winit's
+# pump_app_events) instead of handing main to the event loop.
+[package]
+name = "patui-native"
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+
+[lib]
+name = "patui_native"
+crate-type = ["staticlib", "cdylib"]
+
+[dependencies]
+egui = { version = "0.37", features = ["default_fonts"] }
+egui-wgpu = { version = "0.37", features = ["winit"] }
+egui-winit = "0.37"
+egui_plot = "0.38"
+winit = "0.30"
+pollster = "0.4"
+png = "0.17"
+
+[profile.release]
+opt-level = 2
+
+[workspace]

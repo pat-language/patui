@@ -1,0 +1,9 @@
+[pat]
+commit = "92eaace"
+
+[package]
+name = "patui_tests"
+description = "patui tests (headless)"
+
+[dependencies]
+patui = { path = "../src" }

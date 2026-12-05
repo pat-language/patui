@@ -1,0 +1,15 @@
+[package]
+name = "patui"
+entry = "src/app.pat"
+description = "windows and widgets for pat programs, drawn by egui"
+
+# the pat commit patui is built and checked with
+[pat]
+commit = "92eaace"
+
+# the native library: egui, winit and wgpu behind a C interface
+[native]
+crate = "native"
+lib = "patui_native"
+frameworks = ["AppKit", "Foundation", "CoreFoundation", "CoreGraphics", "CoreText", "CoreVideo", "QuartzCore", "Metal", "IOKit", "IOSurface", "Carbon", "ApplicationServices", "Security", "SystemConfiguration"]
+libs = ["objc"]
