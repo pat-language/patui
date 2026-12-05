@@ -5,7 +5,7 @@ description = "windows and widgets for pat programs, drawn by egui"
 
 # the pat commit patui is built and checked with
 [pat]
-commit = "92eaace"
+commit = "7ecb7ee"
 
 # the native library: egui, winit and wgpu behind a C interface
 [native]
