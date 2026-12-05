@@ -18,6 +18,17 @@ def main() throws UiError:
 
 ![the demo](docs/demo.png)
 
+## Use it
+
+In your project's `pat.toml` (pat 0.7.4 or later):
+
+```toml
+[dependencies]
+patui = { github = "pat-language/patui", tag = "v0.1.0" }
+```
+
+pat fetches it on the next build and records the commit in `pat.lock`.
+
 ## How it works
 
 The program owns the loop. `frame()` draws the frame built so far, reads
